@@ -1,6 +1,6 @@
 **Instalação**
 
-Download o instalador para Windows ou Mac
+Download do instalador para Windows ou Mac
 [link](https://store.unity.com/pt/download?ref=personal)
 
 Para Linux Ubuntu, Debian e derivados (Pacote DEB):
