@@ -1,1 +1,0 @@
-Documentação da Atividade de Computação Gráfica
