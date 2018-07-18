@@ -1,28 +1,30 @@
 **Rodando o programa**
 
 Uma vez que o projeto está aberto, apenas clique no botão com um triângulo (quando o botão ficar azul significa que está rodando).
-![imagem](https://i.imgur.com/0Esr3lw.png)
+![imagem](https://i.imgur.com/Q3wDnPB.png)
 
-Quando o programa estiver rodando, mude para a visão da cena:
-![imagem](https://i.imgur.com/bBCaBeg.png)
+Quando o programa começar a rodar os objetos aparecerão na tela e você estará na visão padrão do "jogo", onde estarão ativas as funcionalidades do projeto.
+![](https://i.imgur.com/T26g1Te.png)
 
-E clique duas vezes no objeto que deseja selecionar (Escolha entre MeshCreator and MeshCreator2):
-![](https://i.imgur.com/b2oIpfe.png)
-
-OBS: Pode ser que haja uma borda alaranjada aleatoriamente sobrepondo o objeto. Quando o shader modifica os vértices do objeto ele não modifica a ferramenta de seleção da UI, portanto os vértices mudam mas o outlining de seleção do objeto (que é criado por default pelo Unity) continua na posição original do objeto. Tanto que se você remover a seleção do objeto, clicando em outro objeto, esse outlining deve desaparecer.
-
+Para acessar as funcionalidades padrões do próprio editor do Unity (desnecessário para a avaliação do projeto), mude para a visão da cena:
+![imagem](https://i.imgur.com/9YM7gXD.png)
 
 **Visualização e Testes**
 
-Para visualizar o objeto: pressionando Alt, utilize os botões do mouse.
+Dentro da janela "Game":
+- Clique e arraste para movimentar a câmera/mudar a visualização (apenas rotaciona no eixo Y).
+- Pressione a tecla Z no teclado para resetar a rotação para 0 graus.
+- Pressione a tecla X no teclado para setar a rotação para 180 graus.
+
+Dentro da janela "Scene" (desnecessário para a avaliação do projeto), para visualizar o objeto, enquanto pressiona Alt, use:
 - Botão direito para rotacionar a câmera (Padrão do Unity)
 - Botão esquerdo para aproximar ou distanciar a câmera (Padrão do Unity)
 
-Para alterar as propriedades do Shader, basta abrir o menu drop down do material presente no objeto selecionado:
-![image](https://i.imgur.com/Xh5MneH.png)
-![image](https://i.imgur.com/G6bJgrJ.png)
+Para alterar as propriedades dos Materials, selecione um objeto clicando no nome dele (os quatro objetos tem seus nomes iniciados com MeshCreator). E a direita embaixo deve aparecer um menu drop down do material presente no objeto selecionado:
+![image](https://i.imgur.com/vodciu5.png)
+![image](https://i.imgur.com/YYByirf.png)
 
-Basta se divertir mudando os valores de posição, escala e rotação.
+Basta se divertir mudando a cor do material e os valores de posição, escala e rotação. Também é possível mudar a cor da luz incidente e o brilho do material. O ideal seria não mexer nos valores das variáveis "Distortion" e "Distortion offset", mas o mesmo foi utilizado para causar o efeito de curva na cerca (essas variáveis são usadas para alterar as coordenadas dos vértices).
 
 Para efeitos de comparação, é possível utilizar as propriedades que foram implementadas pelo próprio Unity, basta acessar o menu do Transform do objeto no canto superior direito:
-![imagem](https://i.imgur.com/h8UVjJK.png)
+![imagem](https://i.imgur.com/Gn3dLOi.png)
