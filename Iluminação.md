@@ -1,0 +1,2 @@
+O modelo de Iluminação utilizado foi o Phong, como pedido pelo professor. Mas o mesmo não foi inteiramente implementado pelos alunos. Pegamos o shader disponibilizado neste site: http://janhalozan.com/2017/08/12/phong-shader/
+E mesclamos o código do mesmo com o nosso código.
