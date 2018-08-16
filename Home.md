@@ -3,6 +3,6 @@
 ### Prof. Dr. Mario Augusto de Souza Liziér
 
 Desenvolvido por:
-* Luan Gustavo Maia Dias - RA: 587737
 * Leonardo Del Lama Furlan - RA: 587389
+* Luan Gustavo Maia Dias - RA: 587737
 * Matheus Augusto Thomaz - RA: 620599
