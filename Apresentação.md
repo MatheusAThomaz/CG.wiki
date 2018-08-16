@@ -1,0 +1,2 @@
+Esse trabalho tem como objetivo o estudo de Computação Gráfica na disciplina da Universidade Federal de São Carlos com campus em Sorocaba.
+Nesse trabalho você pode encontrar uma cena com seis objetos no total, sendo cinco deles objetos modelo e um objeto simples, uma curva de Bézier no movimento que o candelabro faz ao ser arremessado, interação com o usuário, movimento controlado pelo usuário no barril, shader próprio criado pelos desenvolvedores com iluminação Phong e um objeto articulado na cerca.
